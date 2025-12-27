@@ -1,0 +1,140 @@
+/*
+ * Globals
+ */
+ 
+/* Custom default button */
+.button-primary,
+.button-primary:hover,
+.button-primary:focus {
+	color: #fff;
+	text-shadow: none; /* Prevent inheritance from `body` */
+}
+
+.button-secondary,
+.button-secondary:hover,
+.button-secondary:focus {
+	background-color: #7ce200;
+	color: #fff;
+	text-shadow: none; /* Prevent inheritance from `body` */
+}
+
+.font-primary,
+.font-primary:hover,
+.font-primary:focus {
+	color: #98A7FF;
+	text-shadow: none; /* Prevent inheritance from `body` */
+}
+
+/*
+ * Base structure
+ */
+
+.cover-container {
+	max-width: 42em;
+}
+
+/*
+ * Header
+ */
+
+.bd-placeholder-img {
+	font-size: 1.125rem;
+	text-anchor: middle;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	user-select: none;
+}
+
+@media (min-width: 768px) {
+	.bd-placeholder-img-lg {
+		font-size: 3.5rem;
+	}
+}
+
+.nav-masthead .nav-link {
+	padding: 0.25rem 0;
+	font-weight: 700;
+	color: rgba(80, 80, 80, 0.5);
+	background-color: transparent;
+	border-bottom: 0.25rem solid transparent;
+}
+
+.nav-masthead .nav-link:hover,
+.nav-masthead .nav-link:focus {
+	border-bottom-color: rgba(80, 80, 80, 0.25);
+}
+
+.nav-masthead .nav-link + .nav-link {
+	margin-left: 1rem;
+}
+
+.nav-masthead .active {
+	color: #000;
+	border-bottom-color: #000;
+}
+
+.font-primary {
+	color: #6c29ff;
+}
+
+.button-primary {
+	margin-top: 30px;
+	line-height: 0;
+	padding: 25px 40px;
+	border: none;
+	border-radius: 8px;
+	transition: 0.5s;
+	color: #fff;
+	background: #7ce200;
+}
+.button-primary span {
+	font-family: "Nunito", sans-serif;
+	font-weight: 600;
+	font-size: 14px;
+	letter-spacing: 1px;
+}
+
+.button-secondary {
+	margin-top: 30px;
+	line-height: 0;
+	padding: 20px 22px;
+	border: 1.5px solid black;
+	border-color: #7ce200;
+	border-radius: 8px;
+	transition: 0.5s;
+	color: #7ce200;
+	background: #fff;
+}
+.button-secondary span {
+	font-family: "Nunito", sans-serif;
+	font-weight: 600;
+	font-size: 14px;
+	letter-spacing: 1px;
+}
+
+.back-to-top {
+	position: fixed;
+	visibility: hidden;
+	opacity: 0;
+	right: 15px;
+	bottom: 15px;
+	z-index: 99999;
+	background: #0d6efd;
+	width: 40px;
+	height: 40px;
+	border-radius: 8px;
+	transition: all 0.4s;
+}
+.back-to-top i {
+	font-size: 24px;
+	color: #fff;
+	line-height: 0;
+}
+.back-to-top:hover {
+	background: #78aefe;
+	color: #fff;
+}
+.back-to-top.active {
+	visibility: visible;
+	opacity: 1;
+}
